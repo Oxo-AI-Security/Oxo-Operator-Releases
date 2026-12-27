@@ -35,7 +35,7 @@ Ask for a change in plain language. The agent reads your project, plans the work
 
 > 💡 **New to AI agents?** Start with the [5-minute quick start](#-quick-start-in-5-minutes). You only need Windows and an API key from one supported provider — no coding, GPU or local model required.
 
-Representative screenshots from v0.1.47; see the [v0.1.51 release notes](https://github.com/Oxo-AI-Security/Oxo-Operator-Releases/releases/tag/v0.1.51) for current changes.
+See the [v0.1.65 release notes](https://github.com/Oxo-AI-Security/Oxo-Operator-Releases/releases/tag/v0.1.65) for the latest changes. Screenshots use sample data.
 
 ![Oxo Operator new task screen](images/01-new-task-en.png)
 
