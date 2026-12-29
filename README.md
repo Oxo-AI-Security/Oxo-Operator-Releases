@@ -10,7 +10,7 @@
 
 [![Latest release](https://img.shields.io/github/v/release/Oxo-AI-Security/Oxo-Operator-Releases?label=latest&style=flat-square&color=7c3aed)](https://github.com/Oxo-AI-Security/Oxo-Operator-Releases/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D4?style=flat-square&logo=windows)](https://github.com/Oxo-AI-Security/Oxo-Operator-Releases/releases/latest)
-[![Status](https://img.shields.io/badge/status-Preview-orange?style=flat-square)](#-preview-notice)
+[![Status](https://img.shields.io/badge/status-Stable-brightgreen?style=flat-square)](#-windows-installer)
 [![Downloads](https://img.shields.io/github/downloads/Oxo-AI-Security/Oxo-Operator-Releases/total?label=downloads&style=flat-square)](https://github.com/Oxo-AI-Security/Oxo-Operator-Releases/releases)
 [![Source](https://img.shields.io/badge/source-private-lightgrey?style=flat-square)](#-privacy-data--security)
 
@@ -35,7 +35,7 @@ Ask for a change in plain language. The agent reads your project, plans the work
 
 > 💡 **New to AI agents?** Start with the [5-minute quick start](#-quick-start-in-5-minutes). You only need Windows and an API key from one supported provider — no coding, GPU or local model required.
 
-See the [v0.1.66 release notes](https://github.com/Oxo-AI-Security/Oxo-Operator-Releases/releases/tag/v0.1.66) for the latest changes. Screenshots use sample data.
+See the [v0.2.0 release notes](https://github.com/Oxo-AI-Security/Oxo-Operator-Releases/releases/tag/v0.2.0) for the latest changes. Screenshots use sample data.
 
 ![Oxo Operator new task screen](images/01-new-task-en.png)
 
@@ -105,7 +105,7 @@ Each release also includes:
 
 Run the `.exe` and follow the installer. On first launch, read and accept the authorized-use agreement and runtime risk notice.
 
-> ⚠️ **Windows SmartScreen:** this Preview is not Authenticode-signed. Choose **More info → Run anyway**, and compare the installer SHA-256 with the release's `*.sha256` asset if you want to be sure.
+> ⚠️ **Windows SmartScreen** may flag the unsigned installer. Verify its SHA-256 against the `*.sha256` file in the same release before running it.
 
 ### 3️⃣ Connect your model (API key)
 
@@ -176,13 +176,13 @@ Describe the goal and press **Enter**. The agent plans, reads files and runs com
 
 ---
 
-## 🚨 Preview notice
+## 🪟 Windows installer
 
-Oxo Operator is currently a **Preview** release:
+Oxo Operator **v0.2.0** is the first stable Windows release.
 
-- Windows Authenticode signing is not available yet, so SmartScreen warnings are expected. The update feed is independently signed.
-- The installer is built and smoke-tested on Windows x64; full NSIS install/upgrade/auto-restart acceptance is not yet claimed.
-- Features and UI may change between Preview versions.
+- The installer is unsigned, so SmartScreen may display a warning. The update feed is independently signed.
+- Windows x64 checks cover the unpacked application and the update payload. They do not include a full NSIS installation and automatic restart.
+- Verify the installer SHA-256 using the checksum file attached to the release.
 
 ---
 
@@ -197,7 +197,7 @@ The app checks the official signed update feed and offers new versions in the co
 <details>
 <summary>🛡️ Windows says “Unknown publisher” or SmartScreen blocks the installer</summary>
 
-The Preview is not Authenticode-signed. Choose **More info → Run anyway**. Verify the installer against the `*.sha256` asset in the same release.
+The installer is unsigned. Check the source and compare its SHA-256 with the `*.sha256` file in the same release before running it.
 
 </details>
 

@@ -10,7 +10,7 @@
 
 [![最新版本](https://img.shields.io/github/v/release/Oxo-AI-Security/Oxo-Operator-Releases?label=latest&style=flat-square&color=7c3aed)](https://github.com/Oxo-AI-Security/Oxo-Operator-Releases/releases/latest)
 [![平台](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D4?style=flat-square&logo=windows)](https://github.com/Oxo-AI-Security/Oxo-Operator-Releases/releases/latest)
-[![状态](https://img.shields.io/badge/status-Preview-orange?style=flat-square)](#-预览版说明)
+[![状态](https://img.shields.io/badge/status-Stable-brightgreen?style=flat-square)](#-windows-安装说明)
 [![下载量](https://img.shields.io/github/downloads/Oxo-AI-Security/Oxo-Operator-Releases/total?label=downloads&style=flat-square)](https://github.com/Oxo-AI-Security/Oxo-Operator-Releases/releases)
 [![源码](https://img.shields.io/badge/source-private-lightgrey?style=flat-square)](#-隐私数据与安全)
 
@@ -35,7 +35,7 @@
 
 > 💡 **第一次用 AI Agent？** 直接看[5 分钟快速开始](#-5-分钟快速开始)。只需要 Windows 和一个受支持服务商的 API Key，不需要写代码、不需要显卡、也不需要本地模型。
 
-本次更新见 [v0.1.66 发布说明](https://github.com/Oxo-AI-Security/Oxo-Operator-Releases/releases/tag/v0.1.66)。界面截图使用演示数据。
+本次更新见 [v0.2.0 发布说明](https://github.com/Oxo-AI-Security/Oxo-Operator-Releases/releases/tag/v0.2.0)。界面截图使用演示数据。
 
 ![Oxo Operator 新任务界面](images/01-new-task-zh.png)
 
@@ -105,7 +105,7 @@
 
 运行 `.exe` 按提示安装。首次启动会显示授权使用约定与运行风险说明，阅读并勾选确认后进入主界面。
 
-> ⚠️ **Windows SmartScreen**：当前预览版未做 Authenticode 代码签名。请点 **更多信息 → 仍要运行**；如需核对，可把安装包 SHA-256 与 Releases 里的 `*.sha256` 对比。
+> ⚠️ 安装包尚未做 Authenticode 签名，**Windows SmartScreen** 可能会提示风险。运行前，请用同一版本的 `*.sha256` 文件核对安装包摘要。
 
 ### 3️⃣ 连接你的模型（API Key）
 
@@ -176,13 +176,13 @@
 
 ---
 
-## 🚨 预览版说明
+## 🪟 Windows 安装说明
 
-Oxo Operator 目前是 **Preview** 版本：
+Oxo Operator **v0.2.0** 是首个 Windows 正式版。
 
 - 暂未做 Windows Authenticode 代码签名，SmartScreen 提示属正常；更新清单有独立签名。
-- 安装包在 Windows x64 上完成构建与冒烟验收；完整 NSIS 安装/升级/自动重启验收尚未声明通过。
-- Preview 版本之间功能与界面可能变化。
+- Windows x64 验收覆盖解包运行和更新包校验，未执行完整的 NSIS 覆盖安装与自动重启。
+- 安装前可使用本次发布附带的校验文件核对安装包 SHA-256。
 
 ---
 
@@ -197,7 +197,7 @@ Oxo Operator 目前是 **Preview** 版本：
 <details>
 <summary>🛡️ Windows 提示「未知发布者」或 SmartScreen 拦截怎么办？</summary>
 
-当前预览版未做 Authenticode 签名。点「更多信息」→「仍要运行」；可在同一 Release 的 `*.sha256` 资产中核对安装包摘要。
+安装包尚未做 Authenticode 签名。请确认下载来源，并使用同一版本的 `*.sha256` 文件核对安装包摘要。
 
 </details>
 
