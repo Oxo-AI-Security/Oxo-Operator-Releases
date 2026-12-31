@@ -35,7 +35,7 @@ Ask for a change in plain language. The agent reads your project, plans the work
 
 > 💡 **New to AI agents?** Start with the [5-minute quick start](#-quick-start-in-5-minutes). You only need Windows and an API key from one supported provider — no coding, GPU or local model required.
 
-See the [v0.2.1 release notes](https://github.com/Oxo-AI-Security/Oxo-Operator-Releases/releases/tag/v0.2.1) for the latest changes. Screenshots use sample data.
+See the [v0.2.2 release notes](https://github.com/Oxo-AI-Security/Oxo-Operator-Releases/releases/tag/v0.2.2) for the latest changes. Screenshots use sample data.
 
 ![Oxo Operator new task screen](images/01-new-task-en.png)
 
@@ -178,7 +178,7 @@ Describe the goal and press **Enter**. The agent plans, reads files and runs com
 
 ## 🪟 Windows installer
 
-Oxo Operator **v0.2.1** is a stable release for Windows x64.
+Oxo Operator **v0.2.2** is a stable release for Windows x64.
 
 - The installer is unsigned, so SmartScreen may display a warning. The update feed is independently signed.
 - Windows x64 checks cover the unpacked application and the update payload. They do not include a full NSIS installation and automatic restart.

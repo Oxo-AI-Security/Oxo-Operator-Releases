@@ -35,7 +35,7 @@
 
 > 💡 **第一次用 AI Agent？** 直接看[5 分钟快速开始](#-5-分钟快速开始)。只需要 Windows 和一个受支持服务商的 API Key，不需要写代码、不需要显卡、也不需要本地模型。
 
-本次更新见 [v0.2.1 发布说明](https://github.com/Oxo-AI-Security/Oxo-Operator-Releases/releases/tag/v0.2.1)。界面截图使用演示数据。
+本次更新见 [v0.2.2 发布说明](https://github.com/Oxo-AI-Security/Oxo-Operator-Releases/releases/tag/v0.2.2)。界面截图使用演示数据。
 
 ![Oxo Operator 新任务界面](images/01-new-task-zh.png)
 
@@ -178,7 +178,7 @@
 
 ## 🪟 Windows 安装说明
 
-Oxo Operator **v0.2.1** 是适用于 Windows x64 的正式版。
+Oxo Operator **v0.2.2** 是适用于 Windows x64 的正式版。
 
 - 暂未做 Windows Authenticode 代码签名，SmartScreen 提示属正常；更新清单有独立签名。
 - Windows x64 验收覆盖解包运行和更新包校验，未执行完整的 NSIS 覆盖安装与自动重启。
